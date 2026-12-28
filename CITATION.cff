@@ -1,20 +1,12 @@
 cff-version: 1.2.0
-message: "If you use this curated list, please cite it using the metadata below."
 title: "Awesome Buy Me A Coffee"
-abstract: "A curated list of tools, integrations, creators, automation workflows, guides, plugins, and resources related to Buy Me a Coffee and independent creator monetization."
+message: "If you reference this curated list, please cite it as below."
+type: dataset
 authors:
-  - family-names: "Himpfen"
-    given-names: "Brandon"
-license: "CC0-1.0"
-repository-code: "https://github.com/brandonhimpfen/awesome-buymeacoffee"
-keywords:
-  - Buy Me a Coffee
-  - creator economy
-  - monetization
-  - memberships
-  - donations
-  - independent publishing
-  - creator tools
-  - online creators
-  - digital publishing
-  - awesome list
+  - family-names: Himpfen
+    given-names: Brandon
+repository-code: "https://github.com/awelist/awesome-buymeacoffee"
+url: "https://github.com/awelist/awesome-buymeacoffee"
+license: CC0-1.0
+version: "2.2.1"
+date-released: "2026-12-28"
