@@ -1,41 +1,64 @@
-doc "Awesome Name" {
+doc "Awesome Buy Me A Coffee" {
   badges [
-    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/awelist/awesome"),
-    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/awelist/support"),
-    custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/awelist"),
-    custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/awesomelists"),
-    custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/awesomelists"),
-    custom("PayPal", "https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg", "https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ"),
-    custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/awelist"),
+    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/brandonhimpfen/awesome-lists"),
+    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/brandonhimpfen/support"),
+    custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/brandonhimpfen"),
+    custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/brandonhimpfen"),
+    custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/brandonhimpfen"),
+    custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/ListsAwesome"),
     custom("Facebook", "https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg", "https://www.facebook.com/awesomelists")
   ]
   toc = auto
 
-  | 📌 This repository is archived with Zenodo and can be cited using the DOI above.
+  | [![DOI](https://zenodo.org/badge/1021728262.svg)](https://doi.org/10.5281/zenodo.19673124) <br />
+  | [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
   |
-  | > A curated list of resources for
+  | > A curated list of tools, resources, guides, and integrations for creators using Buy Me a Coffee.
   |
-  | Statement about the importance of the topic. Statement about who the list is intended for.
+  | [Buy Me a Coffee](https://www.buymeacoffee.com/) is a platform for creators to receive support from their fans through one-time donations, memberships, and digital product sales.
   |
   | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
 
-  section "Section" {
-    | About this section. Keep this short and focused on what the resources represent.
-    |
-    | - [Example Project One](https://example.com/project-one) — Short, neutral description of what this resource does.
-    | - [Example Project Two](https://example.com/project-two) — Short, neutral description of what this resource does.
+  section "Official Resources" {
+    | - [Buy Me a Coffee Homepage](https://www.buymeacoffee.com/) – Set up your creator page.
+    | - [Buy Me a Coffee Blog](https://www.buymeacoffee.com/blog) – Platform updates, tips, and creator stories.
+    | - [Buy Me a Coffee Help Center](https://help.buymeacoffee.com/en/) – Official support and FAQ.
   }
 
-  section "Another Section" {
-    section "Subsection" {
-      | - [Example Tool One](https://example.com/tool-one) — Short, neutral description of what this resource does.
-      | - [Example Tool Two](https://example.com/tool-two) — Short, neutral description of what this resource does.
-    }
+  section "Guides & Tutorials" {
+    | - [How to Set Up Buy Me a Coffee](https://www.buymeacoffee.com/blog/how-to-set-up-your-page) – Step-by-step setup guide.
+    | - [How to Embed Buy Me a Coffee on Your Website](https://help.buymeacoffee.com/en/articles/5240987-how-to-embed-buy-me-a-coffee-on-your-website) – Add buttons and widgets to your site.
+    | - [Best Practices for Creators](https://www.buymeacoffee.com/blog/category/growth-tips) – Marketing and monetization tips.
+  }
+
+  section "Integrations & Tools" {
+    | - [WordPress Buy Me a Coffee Plugin](https://wordpress.org/plugins/buy-me-a-coffee/) – Add buttons and widgets to WordPress sites.
+    | - [Zapier – Buy Me a Coffee Integrations](https://zapier.com/apps/buy-me-a-coffee/integrations) – Automate workflows with tools like Gmail, Twitter, etc.
+    | - [Buy Me a Coffee API](https://developers.buymeacoffee.com/) – Developer documentation for integrating with the platform.
+  }
+
+  section "Marketing & Growth" {
+    | - [Buy Me a Coffee Creator Stories](https://www.buymeacoffee.com/blog/category/creator-stories) – Learn from other creators’ experiences.
+    | - [YouTube: Buy Me a Coffee](https://www.youtube.com/c/Buymeacoffee/videos) – Tutorials and platform updates.
+    | - [Social Media Tips for Creators](https://www.buymeacoffee.com/blog/category/growth-tips) – Advice for using social media to boost engagement.
+  }
+
+  section "Communities & Forums" {
+    | - [r/BuyMeACoffee on Reddit](https://www.reddit.com/r/BuyMeACoffee/) – Community support and creator discussions.
+    | - [Patreon Community Forums](https://www.patreoncommunity.com/) – While not specific, many topics overlap with Buy Me a Coffee creators.
+  }
+
+  section "Alternative Platforms" {
+    | - [Ko-fi](https://ko-fi.com) – Free membership, shop, and donation platform.
+    | - [Patreon](https://www.patreon.com/) – Subscription-based platform for creators.
+    | - [Liberapay](https://liberapay.com/) – Recurring donation platform for open-source and nonprofit work.
   }
 
   section "Related Awesome Lists" {
-    | - [Awesome Example One](https://example.com/awesome-one) — Short, neutral description of the related list.
-    | - [Awesome Example Two](https://example.com/awesome-two) — Short, neutral description of the related list.
+    | - **[Awesome Blogging Monetization](https://github.com/brandonhimpfen/awesome-blogging-monetization)**
+    | - **[Awesome Ko-fi](https://github.com/brandonhimpfen/awesome-ko-fi)**
+    | - **[Awesome Patreon](https://github.com/brandonhimpfen/awesome-patreon)**
+    | - **[Awesome Content Marketing](https://github.com/brandonhimpfen/awesome-content-marketing)**
   }
 
   section "Contribute" {
@@ -45,17 +68,6 @@ doc "Awesome Name" {
   }
 
   section "License" {
-    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-  }
-
-  section "Maintenance" {
-    | This template includes GitHub Actions workflows for automated link checking:
-    |
-    | - **Links (PR)** checks Markdown links on pull requests.
-    | - **Links (Scheduled → Issue)** runs weekly and opens or updates an issue if it finds broken links.
-    |
-    | You can tune link checking behavior in `lychee.toml`.
-    |
-    | Automated checks: link checking (PR + weekly), duplicate URL detection, and a lightweight Awesome List lint.
+    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
   }
 }
